@@ -1,3 +1,3 @@
 # Priori Labs
 
-We are a new AI Products Studio.
+We build custom AI-powered software, apps, and tools for small businesses.
